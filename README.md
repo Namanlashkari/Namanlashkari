@@ -11,7 +11,6 @@
 <p align="center">
   <a href="https://linkedin.com/in/naman-lashkari"><img src="https://img.shields.io/badge/LinkedIn-naman--lashkari-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:naman.lashkari@gmail.com"><img src="https://img.shields.io/badge/Email-naman.lashkari%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://shorturl.at/cDjtN"><img src="https://img.shields.io/badge/Website-visit-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <img src="https://komarev.com/ghpvc/?username=Namanlashkari&label=PROFILE%20VIEWS&color=00A1E0&style=for-the-badge" alt="Profile views" />
 </p>
 
@@ -131,6 +130,25 @@ I work in Salesforce's **Hyperforce Runtime Platform** org, the platform that Sa
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
+## 🌍 Open source
+
+Merged upstream fixes in projects I use at work and for fun:
+
+| Project | What I fixed |
+|---|---|
+| 🛡️ **[Open Policy Agent](https://github.com/open-policy-agent/opa/pull/9656)** | `ast`: type-check `with` targets against schemas |
+| 🛡️ **[Open Policy Agent](https://github.com/open-policy-agent/opa/pull/9676)** | `opa test --bench`: benchmark each parameterized test case on its own |
+| 📦 **[gVisor](https://github.com/gvisor/gvisor/pull/18132)** | Validate `rt_sigpending`, `getrandom`, `lseek` and `wait4` arguments in the sandboxed kernel |
+| 🏗️ **[HashiCorp terraform-plugin-log](https://github.com/hashicorp/terraform-plugin-log/pull/312)** | Prevent concurrent map writes when masking field values |
+| ⚡ **[OpenResty lua-nginx-module](https://github.com/openresty/lua-nginx-module/pull/2561)** | `shdict:ttl()` could return 0 or "not found" right after a key expired |
+| 🔍 **[Google OSV-SCALIBR](https://github.com/google/osv-scalibr/pull/2711)** | Use the dpkg source version when matching vulnerabilities by source name |
+| 🌸 **[Flower](https://github.com/flwrlabs/flower/pull/8644)** | Reject unsafe SecAgg+ setup and unmask requests on clients |
+| 🔒 **[Trivy checks](https://github.com/aquasecurity/trivy-checks/pull/678)** | AWS-0036: show the variable name instead of its metadata in findings |
+
+[All my merged upstream PRs →](https://github.com/search?q=author%3ANamanlashkari+is%3Apr+is%3Amerged+-user%3ANamanlashkari+-user%3Apurvendra-k+-user%3Ashubham0831&type=pullrequests)
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## 🚀 Side quests
 
 | Project | What it is | Stack |
@@ -138,7 +156,6 @@ I work in Salesforce's **Hyperforce Runtime Platform** org, the platform that Sa
 | 🐈 **[AlpineCatTracker](https://github.com/Namanlashkari/AlpineCatTracker)** | AirTag-style cat location tracker with in-memory and Postgres DAOs | Java 17 · PostgreSQL |
 | 🕵️ **[sql-mysteries](https://github.com/Namanlashkari/sql-mysteries)** | Three 10-minute SQL mysteries you can play right in the browser | HTML · SQL |
 | 🎵 **[YoutubeToSpotifyPlaylist](https://github.com/Namanlashkari/YoutubeToSpotifyPlaylist)** | Turns a YouTube playlist (or your liked videos) into a Spotify playlist | Python |
-| 🧩 **[MachineCoding](https://github.com/Namanlashkari/MachineCoding)** | My take on the classic interview machine-coding problems | LLD · DSA |
 
 **More builds:** CloudOps Platform (Terraform multi-cloud automation) · Custom Kong Plugins (Lua monitoring and API security) · E-commerce Microservices (Spring Boot, Kafka, DDD) · DataInsight (Spark, Airflow, D3.js)
 
