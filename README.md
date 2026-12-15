@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/naman-lashkari"><img src="https://img.shields.io/badge/LinkedIn-naman--lashkari-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:naman.lashkari@gmail.com"><img src="https://img.shields.io/badge/Email-naman.lashkari%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://namanlashkari.github.io/"><img src="https://img.shields.io/badge/Website-namanlashkari.github.io-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <img src="https://komarev.com/ghpvc/?username=Namanlashkari&label=PROFILE%20VIEWS&color=00A1E0&style=for-the-badge" alt="Profile views" />
 </p>
 
