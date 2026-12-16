@@ -139,6 +139,7 @@ Merged upstream fixes in projects I use at work and for fun:
 |---|---|
 | 🛡️ **[Open Policy Agent](https://github.com/open-policy-agent/opa/pull/9656)** | `ast`: type-check `with` targets against schemas |
 | 🛡️ **[Open Policy Agent](https://github.com/open-policy-agent/opa/pull/9676)** | `opa test --bench`: benchmark each parameterized test case on its own |
+| ⛵ **[Istio](https://github.com/istio/istio/pull/63361)** | CNI: skip IPv6 addresses in the ipset when IPv6 is disabled |
 | 📦 **[gVisor](https://github.com/gvisor/gvisor/pull/18132)** | Validate `rt_sigpending`, `getrandom`, `lseek` and `wait4` arguments in the sandboxed kernel |
 | 🏗️ **[HashiCorp terraform-plugin-log](https://github.com/hashicorp/terraform-plugin-log/pull/312)** | Prevent concurrent map writes when masking field values |
 | ⚡ **[OpenResty lua-nginx-module](https://github.com/openresty/lua-nginx-module/pull/2561)** | `shdict:ttl()` could return 0 or "not found" right after a key expired |
