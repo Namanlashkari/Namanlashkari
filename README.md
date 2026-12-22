@@ -143,7 +143,9 @@ Merged upstream fixes in projects I use at work and for fun:
 | 📦 **[gVisor](https://github.com/gvisor/gvisor/pull/18132)** | Validate `rt_sigpending`, `getrandom`, `lseek` and `wait4` arguments in the sandboxed kernel |
 | 🏗️ **[HashiCorp terraform-plugin-log](https://github.com/hashicorp/terraform-plugin-log/pull/312)** | Prevent concurrent map writes when masking field values |
 | ⚡ **[OpenResty lua-nginx-module](https://github.com/openresty/lua-nginx-module/pull/2561)** | `shdict:ttl()` could return 0 or "not found" right after a key expired |
+| ⚡ **[OpenResty stream-lua-nginx-module](https://github.com/openresty/stream-lua-nginx-module/pull/433)** | The same `shdict:ttl()` fix for the stream module |
 | 🔍 **[Google OSV-SCALIBR](https://github.com/google/osv-scalibr/pull/2711)** | Use the dpkg source version when matching vulnerabilities by source name |
+| 🔤 **[Google keep-sorted](https://github.com/google/keep-sorted/pull/143)** | Stop a panic when `skip_lines` excludes a nested block |
 | 🧪 **[Google OSS-Fuzz](https://github.com/google/oss-fuzz/pull/16820)** | Fix the jackson-datatypes-collections Guava fuzzer, which failed the build check on invalid ranges and input |
 | 🌸 **[Flower](https://github.com/flwrlabs/flower/pull/8644)** | Reject unsafe SecAgg+ setup and unmask requests on clients |
 | 🔒 **[Trivy checks](https://github.com/aquasecurity/trivy-checks/pull/678)** | AWS-0036: show the variable name instead of its metadata in findings |
